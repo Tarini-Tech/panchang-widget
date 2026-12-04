@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarini panchang widget example</title>
+</head>
+<body style="font-family: system-ui, sans-serif; max-width: 460px; margin: 24px auto; padding: 0 16px">
+
+<!-- No city: each visitor sees the city on their own timezone. -->
+<div data-tarini-panchang>
+  <a href="https://tarini.app/aaj-ka-panchang">Today's panchang by Tarini</a>
+</div>
+
+<div data-tarini-panchang data-city="मुंबई" data-lang="hi" style="margin-top: 24px">
+  <a href="https://tarini.app/hi/aaj-ka-panchang?city=mumbai">मुंबई का आज का पंचांग, Tarini</a>
+</div>
+
+<script src="https://tarini.app/widget.js" async></script>
+</body>
+</html>
